@@ -1,5 +1,7 @@
 # Bee's Anki Exporter
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 1. export all mature words in one click to clipboard
 2. make yomitan freq dict out of it that auto updates
 
